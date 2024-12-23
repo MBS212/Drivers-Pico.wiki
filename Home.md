@@ -1,0 +1,16 @@
+Drivers-Pico / Front-Pico wiki!
+
+The full electrical diagram of the Cornering Lights:
+![000-el-diagram](https://github.com/user-attachments/assets/e01fd4da-5623-42c9-a5de-aaeee5de53d6)
+
+
+There are 3 videos that give full and detailed description of the Cornering Lights project.
+
+The 1st video address:
+[youtube.com/@mercedes-benz2127 #11:](https://youtu.be/QOX_SNWhKeo?si=Kn9B6xRvpTWioZ1P)
+
+The 2nd video address:
+[youtube.com/@mercedes-benz2127 #12:](https://youtu.be/sk0XZvBpJHA?si=7_n_QFUyMaamn0OF)
+
+The 3rd video address:
+
