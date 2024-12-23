@@ -34,6 +34,6 @@ The 3rd video address:
 ![The light unit bracket Front L & R](https://github.com/user-attachments/assets/ccf1cdc0-c10e-492f-bb65-9115cee05244)
 
 ![The light unit bezel](https://github.com/user-attachments/assets/6a7c5ba7-0142-4fbc-81a2-248a946d1a44)
-
+[light-unit-bezel.stl](https://github.com/MBS212/Drivers-Pico/blob/main/light-unit-bezel.stl)
 
 ***
