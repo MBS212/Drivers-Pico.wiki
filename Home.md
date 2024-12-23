@@ -25,3 +25,5 @@ The 3rd video address:
 ***
 ## The .stl files for printing that are used in the Cornering Lights project:
 
+![The Drivers (Front) Pico enclosure:](https://github.com/user-attachments/assets/d2affc01-b7b2-458a-8058-2bec9f0656a3)
+
