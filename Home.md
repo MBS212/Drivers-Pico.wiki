@@ -27,4 +27,13 @@ The 3rd video address:
 
 ![The Drivers (Front) Pico enclosure:](https://github.com/user-attachments/assets/d2affc01-b7b2-458a-8058-2bec9f0656a3)
 
-![light-unit-bracket(flange)-rear-Right](https://github.com/user-attachments/assets/09b8b9f7-742b-4e64-9b27-8271d40edbe3)
+![The light unit bracket(flange) Rear-Left](https://github.com/user-attachments/assets/9a9e16ce-5815-4633-a801-147c03a3e236)
+
+![The light unit bracket(flange) Rear Right](https://github.com/user-attachments/assets/09b8b9f7-742b-4e64-9b27-8271d40edbe3)
+
+![The light unit bracket Front L & R](https://github.com/user-attachments/assets/ccf1cdc0-c10e-492f-bb65-9115cee05244)
+
+![The light unit bezel](https://github.com/user-attachments/assets/6a7c5ba7-0142-4fbc-81a2-248a946d1a44)
+
+
+***
